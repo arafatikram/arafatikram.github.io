@@ -19,7 +19,6 @@ mermaid:
 # tikzjax: false
 # typograms: false
 
-
 authors:
   - name: Arafat Ibne Ikram
     url: "https://scholar.google.com/citations?user=gml3L4MAAAAJ"
@@ -72,8 +71,6 @@ _styles: >
     text-align: center;
     font-size: 16px;
   }
-
-
 ---
 
 ## Foundation
@@ -84,10 +81,10 @@ Our newly published research, “Cost-Effective Optimal Integration of Renewable
 
 ---
 
-
 ## Why We Conducted This Study
 
 Bangladesh, like many developing nations, faces three major hurdles:
+
 - Growing electricity demand
 - Dependence on fossil fuels
 - Increasing municipal solid waste
@@ -95,18 +92,18 @@ Bangladesh, like many developing nations, faces three major hurdles:
 Remote communities such as Halishahar in Chattogram often rely on expensive diesel generators or unstable grid connections. At the same time, the area generates hundreds of tons of waste daily—an untapped energy resource.
 
 Our goal was to design a practical, real-world solution that:
+
 - Minimizes energy cost
 - Reduces carbon emissions
 - Utilizes local renewable and waste resources
 - Ensures a continuous electricity supply
 
-
 ---
-
 
 ## Proposed Solution
 
 Our proposed microgrid combines five energy technologies:
+
 - Solar PV 🌞
 - Wind Turbines 🌬
 - Waste-to-Energy (FastOx Gasification) ♻️
@@ -123,21 +120,23 @@ Our proposed microgrid combines five energy technologies:
 </div>
 
 To find the most cost-effective configuration, we applied two advanced optimization algorithms:
+
 - Particle Swarm Optimization (PSO)
 - Grey Wolf Optimization (GWO)
 - We also benchmarked results using HOMER, the industry-standard microgrid design software.
 
 ---
 
-
 ## Key Findings
 
 ### 1. WtE Dramatically Lowers Energy Cost
+
 Integrating WtE reduced the system’s Levelized Cost of Energy (LCoE):
 − 22.6% compared to systems without WtE
 − 52.8% compared to HOMER’s baseline
 
 ### 2. GWO Produced the Best Overall Performance
+
 LCoE Results:
 -🟢 GWO: $0.221/kWh
 -🔵 PSO: $0.223/kWh
@@ -145,26 +144,32 @@ LCoE Results:
 GWO achieved the optimum 10× faster than PSO.
 
 ### 3. PSO Achieved the Lowest Carbon Emissions
+
 PSO reduced annual CO₂ emissions to 27,177 tons, outperforming both GWO and HOMER.
 
 ### 4. Solar + WtE = Most Reliable Combination
+
 Annual energy contributions:
+
 - Solar: ~70,000+ MWh
 - WtE: ~63,000 MWh
 - Wind: Lower (location dependent)
 
 ### 5. Real-World Case Study: Halishahar
+
 Using NASA meteorological data, PGCB load data, and local waste profiles, our microgrid met:
+
 - 107,150 MWh annual demand reliably
 - With renewable-driven generation
 
-
 ### Environmental Impact
+
 Annual CO₂ emissions:
+
 - PSO: 27,177 tons
 - GWO: 33,702 tons
 - HOMER baseline: 35,693 tons
-Both optimized systems show major emission reductions.
+  Both optimized systems show major emission reductions.
 
 ---
 
@@ -173,11 +178,12 @@ Both optimized systems show major emission reductions.
 This research provides a scalable blueprint for solving the dual challenges of energy scarcity and waste management.
 
 It can benefit:
+
 - Remote islands
 - Off-grid rural communities
 - Urban areas with high waste production
 - Disaster-prone regions needing resilient energy
-It demonstrates that waste is not a burden—it's a resource.
+  It demonstrates that waste is not a burden—it's a resource.
 
 ---
 
@@ -186,7 +192,6 @@ It demonstrates that waste is not a burden—it's a resource.
 Our work shows that WtE-integrated renewable microgrids can deliver stable, low-cost, and environmentally friendly electricity—especially in developing regions.
 
 The combination of optimization algorithms (GWO & PSO) and real-world data provides a dependable framework for future microgrid planning.
-
 
 ---
 

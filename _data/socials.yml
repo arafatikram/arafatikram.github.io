@@ -46,6 +46,6 @@ scopus_id: 58196590200 # your profile on Scopus
 # youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 # zotero_username: # your zotero username
 custom_social: # can be any name here other than the ones already defined above
-   logo: https://arafatikram.github.io/assets/img/WoS.png # can be png, svg, jpg
-   title: Web of Science
-   url: https://www.webofscience.com/wos/author/record/JAO-3152-2023
+  logo: https://arafatikram.github.io/assets/img/WoS.png # can be png, svg, jpg
+  title: Web of Science
+  url: https://www.webofscience.com/wos/author/record/JAO-3152-2023
