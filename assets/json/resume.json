@@ -1,3 +1,4 @@
+
 {
   "basics": {
     "name": "Arafat Ibne Ikram",
@@ -21,42 +22,83 @@
       }
     ]
   },
+
   "work": [
     {
-      "name": "Park (Bangladesh) Company Ltd.",
-      "position": "Maintenance engineer (Electrical)",
-      "url": "hhttps://bd.linkedin.com/company/park-bangladesh-ltd",
-      "startDate": "2025-03-05",
-      "endDate": "2024-11-30",
-      "summary": "Responsible for electrical system installation, compliance, and maintenance operations, including:",
+      "name": "Project Management and Engineering Consultant (PROmec), Chattogram",
+      "position": "Electrical Engineer",
+      "url": "https://www.linkedin.com/company/project-management-and-engineering-consultant-promec",
+      "startDate": "2026-09",
+      "endDate": "Present",
+      "summary": "Responsible for electrical system design, MEP, and project execution. including:",
       "highlights": [
-        " Performed preventive and corrective maintenance following approved procedures",
-        "Ensured compliance with government, corporate safety, and environmental regulations",
-        "Supported unit management in departmental and facility budget preparation"
+        "Design MV and LV substations for hospital, commercial, and industrial facilities.",
+        "Prepare Single-Line Diagrams (SLDs), perform MEP load calculations, and develop electrical system designs.",
+        "Conduct risk assessments and design Lightning Protection Systems (LPS) and Earthing Protection Systems (EPS).",
+        "Design and simulate rooftop Solar PV systems using PVsyst to evaluate energy output and overall feasibility.",
+        "Ensure compliance with BNBC, NFPA, IEC, and applicable ASHRAE standards.",
+        "Coordinate MEP designs with architects, structural engineers, contractors, and vendors.",
+        "Prepare Electrical Licensing Board (ELB) documentation, Bills of Quantities (BoQs), and cost estimates; conduct site inspections, supervise installations, and support testing and commissioning."
       ]
     },
     {
-      "name": "Catalyst Solutions (Sister concern of Adiva Graphics)",
+      "name": "Park (Bangladesh) Company Ltd., Chattogram",
+      "position": "Junior Electrical Engineer (Maintenance)",
+      "url": "https://bd.linkedin.com/company/park-bangladesh-ltd",
+      "startDate": "2026-09",
+      "endDate": "Present",
+      "summary": "Responsible for electrical system installation, compliance, and maintenance operations, including:",
+      "highlights": [
+        "Install, erect, commission, repair, and maintain fabric dyeing machines.",
+        "Diagnose and troubleshoot mechanical and electrical faults.",
+        "Perform preventive and corrective maintenance of dyeing machinery.",
+        "Prepare maintenance reports and maintain service records.",
+        "Follow safety standards (BNBC & NFPA) and company procedures during all maintenance activities."
+    ]
+    },
+    {
+      "name": "Catalyst Solutions (Sister concern of Adiva)",
       "position": "Data Analyst (Associate)",
       "url": "https://www.linkedin.com/company/adiva-graphics",
       "startDate": "2023-11-15",
-      "endDate": "2024-02-28",
+      "endDate": "2024-11-28",
       "summary": "Primary task was to analyse, visualize, and error-checking of market research data, including collected brand public awareness, brand perception, brand health tracking data for world-leading research firms such as IPSOS & LRW material..",
-      "highlights": ["Data Manipulation", "Statistical Operation", "Data Cleaning", "Error Checking", "Data Visualization"]
+      "highlights": [
+        "Prepared and validated large datasets for NLP-based machine learning models using Python.",
+        "Applied statistical analysis (z-test, t-test, A/B testing), to identify trends, evaluate performance, and generate insights.",
+        "Built Power BI dashboards for KPI monitoring and data visualization."]
     },
     {
       "name": "International Islamic University Chittagong",
-      "position": "Graduate Teaching Assistant",
+      "position": "Teaching Assistant (Power Electronics & Renewable Energy)",
       "url": "https://www.iiuc.ac.bd/",
-      "startDate": "2023-01-05",
-      "endDate": "2023-11-01",
-      "summary": "GTA for the following Tutorial sessions, Laboratory demonstrations, and Viva session of the undergraduate program",
+      "startDate": "2023-01",
+      "endDate": "2023-11",
+      "summary": "Assisted university faculty in guiding 20+ undergraduate students for the following tutorial sessions:",
       "highlights": [
-        "Assessing Renewable generation using Weibull distribution & beta function.",
-        "MPPT-based PV Design using MATLAB simulation environment.",
-        "Simulation on HOMER for Distributed generation and assessing CAPEX and LCOE for the projected model."
+        "Bridge-inverter modeling and controlling.",
+        "Designing MPPT-based solar power systems in steady-state conditions.",
+        "Assessing CAPEX and LCOE for projected models."
       ]
     },
+    {
+      "name": "King Fahd University of Petroleum & Minerals, Saudi Arabia",
+      "position": "Research Assistant (Remote)",
+      "url": "https://cie.kfupm.edu.sa/",
+      "startDate": "2022-06",
+      "endDate": "2022-12",
+      "summary": "Conducted research on waste-to-energy generation systems integrated with renewable energy sources, focusing on annual cost, risk factors, economic life cycle assessment, and environmental impact analysis, resulting in 8% cost reduction.",
+      "highlights": [
+        "Cost-Effective Optimal Integration of Renewable Energy and Waste-to-Energy Technologies",
+        "Techno-Economic Assessment and Environmental Impact Analysis of Hybrid Storage System Integrated Microgrid",
+        "Economic analysis and optimal design of micro-grid using pso algorithm"
+      ]
+    },
+
+
+
+
+
     {
       "name": "General Electric Manufacturing Company Limited",
       "position": "Industrial Trainee Engineer",
@@ -252,3 +294,4 @@
     }
   ]
 }
+
