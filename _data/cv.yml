@@ -1,189 +1,174 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Arafat Ibne Ikram
+  label: Electrical Engineer & Researcher
+  email: arafatibne.ikram@gmail.com
+  location: Chattogram, Bangladesh
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  summary: Electrical Engineer with nearly 2 years of industrial experience in substation, switchgear, and Solar PV design with BNBC, IEC, and NFPA compliance, backed by peer-reviewed IEEE and journal publications in renewable energy optimization and machine learning.
   social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
-
+      username: arafat-ibne-ikram
+    - network: GitHub
+      username: arafatikram
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
-
+      - institution: International Islamic University Chittagong
+        location: Chattogram, Bangladesh
+        area: Electrical and Electronic Engineering (EEE)
+        studyType: B.Sc.
+        start_date: ""
+        end_date: "2022"
+        score: 3.37/4.00
+        courses: "Thesis: Techno-Economic Assessment of PSO Optimized Microgrid with Hydrogen Storage System"
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Solaric Group (Solar Intercontinental Ltd.)
+        position: Assistant Engineer - Business Development
+        location: Chattogram, Bangladesh
+        start_date: 2026-12
+        end_date: present
+        summary: Hybrid field and engineering role focused on commercial and industrial Solar PV systems, B2B proposals, and export sales.
         highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+          - Designed on-grid, hybrid, and rooftop Solar PV systems, including cable sizing, earthing calculations, and string configurations.
+          - Conducted site surveys, technical feasibility assessments, SLDs, electrical layouts, and CAPEX/OPEX models.
+      - company: Project Management and Engineering Consultant (PROmec)
+        position: Electrical Engineer
+        location: Chattogram, Bangladesh
+        start_date: 2024-01
+        end_date: 2026-12
+        summary: Promoted from Junior Electrical Engineer (Jan 2024 – Mar 2025) to Electrical Engineer (Apr 2025 – Dec 2026).
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
+          - Designed 11 kV/0.4 kV MV/LV substations (up to 1,500 kVA), standby generator systems (up to 500 kVA), LT/DB SLDs, and MEP load calculations.
+          - Prepared ELB documentation, BoQs, cost estimates, CAD drawing sets, voltage drop/lighting simulations (DIALux), and supported site commissioning under BNBC, NFPA, IEC, and ASHRAE standards.
+    Research & Teaching:
+      - company: International Islamic University Chittagong
+        position: Teaching Assistant (Power Electronics & Renewable Energy)
+        location: Chattogram, Bangladesh
+        start_date: 2023-01
+        end_date: 2023-11
+        highlights:
+          - Guided 20+ undergraduates in tutorials covering bridge-inverter modeling, MPPT solar PV design, and CAPEX/OPEX/LCOE analysis.
+      - company: King Fahd University of Petroleum & Minerals (Remote)
+        position: Research Assistant (Waste-to-Energy Systems)
+        location: Dhahran, Saudi Arabia
+        start_date: 2022-06
+        end_date: 2022-12
+        highlights:
+          - Researched integrated waste-to-energy and renewable systems (life-cycle economics, risk, and environmental impact), achieving an 8% cost reduction.
+    Training:
+      - company: General Electric Manufacturing Company Ltd. (GEMCO)
+        position: Industrial Trainee (Distribution Transformer Manufacturing)
+        location: Chattogram, Bangladesh
+        start_date: 2022-01
+        end_date: 2022-02
+        highlights:
+          - Worked on distribution transformer CAD design, winding sizing, and Megger insulation testing.
     Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: Embedded & Robotics Group, EEE Club, IIUC
+        position: Senior Executive
+        location: Chattogram, Bangladesh
+        start_date: 2021-01
+        end_date: 2021-12
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
+          - Organized and led Arduino/Python, IoT, and line-follower robotics workshops for 10+ students.
     Awards:
-      - title: Nobel Prize in Physics
+      - title: Top-10 Best Student Paper Award
         authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
+          - IEEE-ICEEICT
+        date: 2024-05
+        awarder: IEEE-ICEEICT
+      - title: Outstanding Presentation Achievement
         authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
+          - IEEE-STI
+        date: 2023-12
+        awarder: IEEE-STI
+      - title: Best Paper Award of the Session
+        authors:
+          - IEEE-IHCSP
+        date: 2023-03
+        awarder: IEEE-IHCSP
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: Robust optimization of a battery-supercapacitor microgrid under load demand uncertainty
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+          - M. R. Islam
+          - A. I. Ikram
+          - M. A. Uddin
+          - R. Ahamed
+        publisher: Next Energy (vol. 11, p. 100552)
+        releaseDate: "2026"
+      - title: Cost-effective optimal integration of renewable energy and waste-to-energy technologies
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+          - M. S.-U. Islam
+          - M. A. B. Zafar
+          - M. R. Islam
+          - A. I. Ikram
+          - M. Shafiullah
+        publisher: The Journal of Engineering (vol. 2025, no. 1, p. e70148)
+        releaseDate: "2025"
+      - title: Techno-economic assessment and environmental impact analysis of hybrid storage system integrated microgrid
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
+          - A. I. Ikram
+          - M. Shafiullah
+          - M. R. Islam
+          - M. K. Rocky
+        publisher: Arabian Journal for Science and Engineering (vol. 49, no. 12, pp. 15917-15934)
+        releaseDate: "2024"
+      - title: "Optimizing energy consumption in smart homes: Load scheduling approaches"
+        authors:
+          - A. I. Ikram
+          - A. Ullah
+          - D. Datta
+          - A. Islam
+          - T. Ahmed
+        publisher: IET Power Electronics (vol. 17, no. 16, pp. 2656-2668)
+        releaseDate: "2024"
+      - title: Techno-economic optimization of grid-integrated hybrid storage system using genetic algorithm
+        authors:
+          - A. I. Ikram
+          - M. S.-U. Islam
+          - M. A. B. Zafar
+          - M. K. Rocky
+          - A. Rahman
+        publisher: IEEE IHCSP (pp. 300-305)
+        releaseDate: "2023"
+        summary: Received Best Paper Award.
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Solar PV & Power Systems
+        level: Advanced
+        keywords: On-grid/Hybrid/Rooftop PV, String Sizing, Cable & Voltage Drop, Earthing & Lightning Protection, 11/0.4 kV Substations, Switchgear, Relay Coordination, SLDs
+      - name: Techno-Economic Analysis
+        level: Advanced
+        keywords: CAPEX/OPEX Modeling, BoQ & Cost Estimation, Feasibility Studies, Site Surveys
+      - name: Standards & Compliance
+        level: Advanced
+        keywords: BNBC, RSC, IEC, IEEE, NFPA, ASHRAE, ELB Licensing
+      - name: Engineering & Simulation Tools
+        level: Advanced
+        keywords: AutoCAD Electrical, DIALux, MATLAB/Simulink, SolidWorks
+      - name: Data Analytics & Optimization
+        level: Proficient
+        keywords: Python (NumPy, pandas, scikit-learn, TensorFlow), SQL, Bash, Statistical Testing, Metaheuristic Optimization
+      - name: Documentation & Tools
+        level: Proficient
+        keywords: LaTeX, EndNote, Mendeley, Microsoft Office, Google Suite
+    Certifications:
+      - name: AutoCAD Electrical Essentials Course
+        date: ""
+        issuer: SourceCAD
+      - name: Microsoft Security Essentials Professional Certificate
+        date: ""
+        issuer: Microsoft
+      - name: Career Essentials in Data Analysis
+        date: ""
+        issuer: Microsoft
+      - name: Artificial Neural Networks (ANN) with Keras in Python and R
+        date: ""
+        issuer: Coursera
+      - name: SQL for Data Science
+        date: ""
+        issuer: Coursera / UC Davis
+      - name: MATLAB Programming for Engineers and Scientists Specialization
+        date: ""
+        issuer: Coursera
+      - name: Python Programming:- Machine Learning, Deep Learning
+        date: ""
+        issuer: ""

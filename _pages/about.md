@@ -28,7 +28,7 @@ latest_posts:
 ---
 
   <p style="text-align:justify">
-Arafat Ibne Ikram is an Electrical Engineer and researcher with experience across commercial and industrial Solar PV systems, MV/LV power distribution engineering, and optimization-driven energy research. He serves as an Assistant Engineer – Business Development at <strong>Solaric Group (Solar Intercontinental Ltd.)</strong> in Chattogram, where he designs on-grid, hybrid, and rooftop solar PV systems—covering string configuration, cable sizing, earthing, SLDs, site feasibility, and CAPEX/OPEX modeling for B2B and export clients. Previously, he worked at <strong>Project Management and Engineering Consultant (PROmec)</strong> (2024–2026), progressing from Junior Electrical Engineer to Electrical Engineer while designing 11 kV/0.4 kV substations (up to 1,500 kVA) and standby generators (up to 500 kVA), preparing ELB documentation and BoQs, and applying BNBC, IEC, NFPA, and ASHRAE standards.
+Arafat Ibne Ikram is an Electrical Engineer and researcher with experience across commercial and industrial Solar PV systems, MV/LV power distribution engineering, and optimization-driven energy research. He serves as an Assistant Engineer – Desgin and Optimization at <strong>Solaric Group (Solar Intercontinental Ltd.)</strong> in Chattogram, where he designs on-grid, hybrid, and rooftop solar PV systems—covering string configuration, cable sizing, earthing, SLDs, site feasibility, and CAPEX/OPEX modeling for B2B and export clients. Previously, he worked at <strong>Project Management and Engineering Consultant (PROmec)</strong> (2024–2026), progressing from Junior Electrical Engineer to Electrical Engineer while designing 11 kV/0.4 kV substations (up to 1,500 kVA) and standby generators (up to 500 kVA), preparing ELB documentation and BoQs, and applying BNBC, IEC, NFPA, and ASHRAE standards.
   </p>
 
   <p style="text-align:justify">
@@ -44,7 +44,3 @@ Research Focus:
 - Techno-economic modeling (CAPEX/OPEX/LCOE) and low-carbon grid transition
 
 Published journal articles and conference proceedings are available on the [Publications](https://arafatikram.github.io/publications/) page.
-
-```[cite: 1, 2, 3]
-
-```
